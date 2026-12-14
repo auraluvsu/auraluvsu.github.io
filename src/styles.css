@@ -224,6 +224,8 @@ footer a { margin-left: auto; }
 .contact .button { background: var(--gold); border-color: var(--gold); color: var(--night); }
 .contact .button:hover { background: var(--ink); border-color: var(--ink); }
 .form-status { margin-top: 1rem; font-weight: 700; min-height: 1.5em; }
+.contact .trap { display: none; }
+.contact .button:disabled { opacity: 0.6; cursor: wait; }
 
 /* journey */
 .journey-intro { min-height: calc(100vh - 6rem); min-height: calc(100svh - 6rem); display: grid; place-content: center; padding: 2rem var(--gutter) 6rem; text-align: center; }
